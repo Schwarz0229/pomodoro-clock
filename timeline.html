@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时间线</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">时间线</h1>
+                    <button class="btn-secondary" id="generate-report">生成报告</button>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line" style="height: calc(100% + 24px);"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold text-lg">完成项目报告</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 工作</div>
+                            </div>
+                            <button class="btn-icon" style="width: 44px; height: 44px;" aria-label="编辑">
+                                <i class="fa-solid fa-pencil"></i>
+                            </button>
+                        </div>
+                        <div class="flex gap-8 mt-4">
+                            <div class="tag tag-red">工作</div>
+                            <span class="text-xs text-muted">今天 14:30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line" style="height: calc(100% + 24px);"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold text-lg">学习新框架</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 学习</div>
+                            </div>
+                            <button class="btn-icon" style="width: 44px; height: 44px;" aria-label="编辑">
+                                <i class="fa-solid fa-pencil"></i>
+                            </button>
+                        </div>
+                        <div class="flex gap-8 mt-4">
+                            <div class="tag tag-blue">学习</div>
+                            <span class="text-xs text-muted">今天 14:00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line" style="height: calc(100% + 24px);"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold text-lg">阅读技术文档</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 阅读</div>
+                            </div>
+                            <button class="btn-icon" style="width: 44px; height: 44px;" aria-label="编辑">
+                                <i class="fa-solid fa-pencil"></i>
+                            </button>
+                        </div>
+                        <div class="flex gap-8 mt-4">
+                            <div class="tag tag-green">阅读</div>
+                            <span class="text-xs text-muted">今天 10:30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line" style="height: calc(100% + 24px);"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold text-lg">整理会议笔记</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 工作</div>
+                            </div>
+                            <button class="btn-icon" style="width: 44px; height: 44px;" aria-label="编辑">
+                                <i class="fa-solid fa-pencil"></i>
+                            </button>
+                        </div>
+                        <div class="flex gap-8 mt-4">
+                            <div class="tag tag-red">工作</div>
+                            <span class="text-xs text-muted">昨天 16:00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold text-lg">思考产品方案</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 创意</div>
+                            </div>
+                            <button class="btn-icon" style="width: 44px; height: 44px;" aria-label="编辑">
+                                <i class="fa-solid fa-pencil"></i>
+                            </button>
+                        </div>
+                        <div class="flex gap-8 mt-4">
+                            <div class="tag tag-pink">创意</div>
+                            <span class="text-xs text-muted">昨天 14:30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-20 text-muted text-sm py-8">
+                    已加载全部记录
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

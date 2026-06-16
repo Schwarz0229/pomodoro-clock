@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务关联</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">任务关联</h1>
+                    <div class="w-14"></div>
+                </div>
+
+                <div class="card">
+                    <div class="flex-center gap-12" style="color: #9ca3af;">
+                        <i class="fa-solid fa-search text-lg"></i>
+                        <input type="text" placeholder="搜索任务..." />
+                    </div>
+                </div>
+
+                <div class="mt-20">
+                    <div class="task-item">
+                        <div class="flex-center gap-14">
+                            <div class="w-12 h-12 rounded-xl bg-primary/10 flex-center">
+                                <i class="fa-solid fa-file-text text-primary"></i>
+                            </div>
+                            <div class="task-info">
+                                <div class="task-name">完成项目报告</div>
+                                <div class="task-progress">3 / 5 番茄</div>
+                            </div>
+                        </div>
+                        <button class="task-button secondary">已关联</button>
+                    </div>
+
+                    <div class="task-item">
+                        <div class="flex-center gap-14">
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 flex-center">
+                                <i class="fa-solid fa-book-open text-blue-600"></i>
+                            </div>
+                            <div class="task-info">
+                                <div class="task-name">学习新框架</div>
+                                <div class="task-progress">0 / 3 番茄</div>
+                            </div>
+                        </div>
+                        <button class="task-button primary">关联</button>
+                    </div>
+
+                    <div class="task-item">
+                        <div class="flex-center gap-14">
+                            <div class="w-12 h-12 rounded-xl bg-green-50 flex-center">
+                                <i class="fa-solid fa-file-check text-green-600"></i>
+                            </div>
+                            <div class="task-info">
+                                <div class="task-name">整理会议笔记</div>
+                                <div class="task-progress">1 / 2 番茄</div>
+                            </div>
+                        </div>
+                        <button class="task-button primary">关联</button>
+                    </div>
+
+                    <div class="task-item">
+                        <div class="flex-center gap-14">
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 flex-center">
+                                <i class="fa-solid fa-book text-purple-600"></i>
+                            </div>
+                            <div class="task-info">
+                                <div class="task-name">阅读技术文档</div>
+                                <div class="task-progress">0 / 4 番茄</div>
+                            </div>
+                        </div>
+                        <button class="task-button primary">关联</button>
+                    </div>
+                </div>
+
+                <button class="btn-primary w-full mt-24" id="add-task-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>新增任务</span>
+                </button>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

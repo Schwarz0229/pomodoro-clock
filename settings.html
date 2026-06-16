@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设置中心</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">设置中心</h1>
+                    <div class="w-14"></div>
+                </div>
+
+                <div class="card mb-12">
+                    <div class="font-semibold mb-12">专注设置</div>
+                    <div class="space-y-16">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">番茄时长</div>
+                                <div class="text-sm text-muted mt-1">每个番茄的专注时间</div>
+                            </div>
+                            <div class="flex items-center gap-8">
+                                <span class="text-lg font-semibold">25</span>
+                                <span class="text-muted">分钟</span>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">短休息时长</div>
+                                <div class="text-sm text-muted mt-1">每个番茄后的休息时间</div>
+                            </div>
+                            <div class="flex items-center gap-8">
+                                <span class="text-lg font-semibold">5</span>
+                                <span class="text-muted">分钟</span>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">长休息时长</div>
+                                <div class="text-sm text-muted mt-1">每4个番茄后的休息时间</div>
+                            </div>
+                            <div class="flex items-center gap-8">
+                                <span class="text-lg font-semibold">15</span>
+                                <span class="text-muted">分钟</span>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-12">
+                    <div class="font-semibold mb-12">提醒设置</div>
+                    <div class="space-y-16">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">专注结束提醒</div>
+                                <div class="text-sm text-muted mt-1">番茄计时结束时提醒</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">休息结束提醒</div>
+                                <div class="text-sm text-muted mt-1">休息计时结束时提醒</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">保持屏幕常亮</div>
+                                <div class="text-sm text-muted mt-1">专注期间保持屏幕开启</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="font-semibold mb-12">应用设置</div>
+                    <div class="space-y-16">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">深色模式</div>
+                                <div class="text-sm text-muted mt-1">切换深色/浅色主题</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">数据备份</div>
+                                <div class="text-sm text-muted mt-1">自动备份专注数据</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">每日提醒</div>
+                                <div class="text-sm text-muted mt-1">每天提醒开始专注</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-12">
+                    <div class="flex-between">
+                        <div>
+                            <div class="font-medium">关于我们</div>
+                            <div class="text-sm text-muted mt-1">版本 2.0.1</div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-muted"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

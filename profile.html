@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex justify-end mb-24">
+                    <button class="btn-icon" id="edit-profile-btn" aria-label="编辑资料">
+                        <i class="fa-solid fa-pencil"></i>
+                    </button>
+                </div>
+
+                <div class="text-center mb-24">
+                    <div class="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-primary to-orange-400 flex-center mb-6">
+                        <i class="fa-solid fa-user text-white text-3xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold">番茄爱好者</h1>
+                    <p class="text-muted mt-2">Lv.8 专注达人</p>
+                    <div class="flex-center gap-4 mt-4">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-flame text-orange-500"></i>
+                            <span class="text-sm">连续专注 7 天</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-8 mb-24">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">128</div>
+                        <div class="text-xs text-muted mt-1">番茄数</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">54h</div>
+                        <div class="text-xs text-muted mt-1">专注时长</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">92%</div>
+                        <div class="text-xs text-muted mt-1">完成率</div>
+                    </div>
+                </div>
+
+                <div class="card mb-16">
+                    <div class="font-semibold mb-12">快捷入口</div>
+                    <div class="grid grid-cols-4 gap-8">
+                        <button class="action-btn" id="quick-record">
+                            <div class="w-14 h-14 mx-auto rounded-xl bg-primary/10 flex-center mb-4">
+                                <i class="fa-solid fa-plus text-primary"></i>
+                            </div>
+                            <div class="text-xs font-medium">快速记录</div>
+                        </button>
+                        <button class="action-btn" id="view-timeline">
+                            <div class="w-14 h-14 mx-auto rounded-xl bg-blue-50 flex-center mb-4">
+                                <i class="fa-solid fa-clock text-blue-600"></i>
+                            </div>
+                            <div class="text-xs font-medium">时间线</div>
+                        </button>
+                        <button class="action-btn" id="view-calendar">
+                            <div class="w-14 h-14 mx-auto rounded-xl bg-green-50 flex-center mb-4">
+                                <i class="fa-solid fa-calendar text-green-600"></i>
+                            </div>
+                            <div class="text-xs font-medium">日历</div>
+                        </button>
+                        <button class="action-btn" id="view-report">
+                            <div class="w-14 h-14 mx-auto rounded-xl bg-purple-50 flex-center mb-4">
+                                <i class="fa-solid fa-file-text text-purple-600"></i>
+                            </div>
+                            <div class="text-xs font-medium">报告</div>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card mb-12">
+                    <div class="font-semibold mb-12">我的成就</div>
+                    <div class="flex flex-wrap gap-6">
+                        <div class="achievement-card">
+                            <div class="w-12 h-12 rounded-xl bg-yellow-50 flex-center">
+                                <i class="fa-solid fa-trophy text-yellow-600"></i>
+                            </div>
+                            <div class="text-xs font-medium mt-3">专注新星</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="w-12 h-12 rounded-xl bg-orange-50 flex-center">
+                                <i class="fa-solid fa-flame text-orange-600"></i>
+                            </div>
+                            <div class="text-xs font-medium mt-3">连续专注</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 flex-center">
+                                <i class="fa-solid fa-star text-purple-600"></i>
+                            </div>
+                            <div class="text-xs font-medium mt-3">月度达人</div>
+                        </div>
+                        <div class="achievement-card locked">
+                            <div class="w-12 h-12 rounded-xl bg-gray-100 flex-center">
+                                <i class="fa-solid fa-lock text-gray-400"></i>
+                            </div>
+                            <div class="text-xs font-medium mt-3 text-muted">解锁中</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="space-y-16">
+                        <button class="w-full text-left">
+                            <div class="flex-between">
+                                <div class="flex-center gap-10">
+                                    <i class="fa-solid fa-gear text-muted"></i>
+                                    <span class="font-medium">设置中心</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </button>
+                        <div class="h-px bg-gray-100"></div>
+                        <button class="w-full text-left">
+                            <div class="flex-between">
+                                <div class="flex-center gap-10">
+                                    <i class="fa-solid fa-tag text-muted"></i>
+                                    <span class="font-medium">标签管理</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </button>
+                        <div class="h-px bg-gray-100"></div>
+                        <button class="w-full text-left">
+                            <div class="flex-between">
+                                <div class="flex-center gap-10">
+                                    <i class="fa-solid fa-target text-muted"></i>
+                                    <span class="font-medium">目标设置</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </button>
+                        <div class="h-px bg-gray-100"></div>
+                        <button class="w-full text-left">
+                            <div class="flex-between">
+                                <div class="flex-center gap-10">
+                                    <i class="fa-solid fa-palette text-muted"></i>
+                                    <span class="font-medium">个性化</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </button>
+                        <div class="h-px bg-gray-100"></div>
+                        <button class="w-full text-left">
+                            <div class="flex-between">
+                                <div class="flex-center gap-10">
+                                    <i class="fa-solid fa-database text-muted"></i>
+                                    <span class="font-medium">数据管理</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-muted"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

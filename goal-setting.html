@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>目标设置</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">目标设置</h1>
+                    <div class="w-14"></div>
+                </div>
+
+                <div class="card mb-16">
+                    <div class="text-center py-12">
+                        <div class="text-5xl font-bold text-primary">23/30</div>
+                        <div class="text-muted mt-4">本月目标进度</div>
+                        <div class="w-full h-3 bg-gray-100 rounded-full mt-8 overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary to-orange-400 rounded-full" style="width: 77%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-12">
+                    <div class="font-semibold mb-12">专注目标</div>
+                    <div class="space-y-16">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">每日番茄目标</div>
+                                <div class="text-sm text-muted mt-1">每天计划完成的番茄数</div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <button class="btn-icon" style="width: 36px; height: 36px;">
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                <span class="text-xl font-bold w-12 text-center">8</span>
+                                <button class="btn-icon" style="width: 36px; height: 36px;">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">每周专注时长</div>
+                                <div class="text-sm text-muted mt-1">每周计划专注的总时长</div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <button class="btn-icon" style="width: 36px; height: 36px;">
+                                    <i class="fa-solid fa-minus"></i>
+                                </button>
+                                <span class="text-xl font-bold w-12 text-center">20</span>
+                                <span class="text-muted">小时</span>
+                                <button class="btn-icon" style="width: 36px; height: 36px;">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="font-semibold mb-12">挑战目标</div>
+                    <div class="space-y-12">
+                        <div class="flex-between">
+                            <div class="flex-center gap-10">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex-center">
+                                    <i class="fa-solid fa-flame text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">连续专注挑战</div>
+                                    <div class="text-sm text-muted">连续完成7天专注</div>
+                                </div>
+                            </div>
+                            <div class="tag tag-red">进行中</div>
+                        </div>
+                        <div class="flex-between">
+                            <div class="flex-center gap-10">
+                                <div class="w-10 h-10 rounded-lg bg-green-50 flex-center">
+                                    <i class="fa-solid fa-trophy text-green-600"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">月度专注达人</div>
+                                    <div class="text-sm text-muted">本月完成100个番茄</div>
+                                </div>
+                            </div>
+                            <div class="tag tag-gray">未开始</div>
+                        </div>
+                        <div class="flex-between">
+                            <div class="flex-center gap-10">
+                                <div class="w-10 h-10 rounded-lg bg-blue-50 flex-center">
+                                    <i class="fa-solid fa-award text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">专注新星</div>
+                                    <div class="text-sm text-muted">完成第一个番茄</div>
+                                </div>
+                            </div>
+                            <div class="tag tag-green">已完成</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

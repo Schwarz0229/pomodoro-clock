@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>打断处理</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="text-center pt-20">
+                    <div class="w-24 h-24 mx-auto mb-16 rounded-full bg-orange-100 flex-center">
+                        <i class="fa-solid fa-alert-circle text-4xl text-orange-500"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold mb-4">被打断了？</h1>
+                    <p class="text-secondary text-base">选择如何处理当前番茄钟</p>
+                </div>
+
+                <div class="mt-32">
+                    <button class="w-full card mb-12 text-left" id="temp-pause-btn">
+                        <div class="flex-center gap-14">
+                            <div class="w-14 h-14 rounded-xl bg-yellow-50 flex-center">
+                                <i class="fa-solid fa-pause text-yellow-600 text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="font-bold text-lg">临时暂停</div>
+                                <div class="text-sm text-muted mt-1">稍后继续当前番茄钟</div>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-muted"></i>
+                        </div>
+                    </button>
+
+                    <button class="w-full card mb-12 text-left" id="abandon-btn">
+                        <div class="flex-center gap-14">
+                            <div class="w-14 h-14 rounded-xl bg-red-50 flex-center">
+                                <i class="fa-solid fa-xmark text-red-600 text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="font-bold text-lg">放弃当前番茄钟</div>
+                                <div class="text-sm text-muted mt-1">清空计时，重新开始</div>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-muted"></i>
+                        </div>
+                    </button>
+
+                    <button class="w-full card text-left" id="continue-btn">
+                        <div class="flex-center gap-14">
+                            <div class="w-14 h-14 rounded-xl bg-green-50 flex-center">
+                                <i class="fa-solid fa-play text-green-600 text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="font-bold text-lg">完成打断继续</div>
+                                <div class="text-sm text-muted mt-1">立即恢复专注计时</div>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-muted"></i>
+                        </div>
+                    </button>
+                </div>
+
+                <button class="btn-secondary w-full mt-32" id="cancel-btn">取消</button>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

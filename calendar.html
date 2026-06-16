@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日历</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">日历</h1>
+                    <div class="w-14"></div>
+                </div>
+
+                <div class="flex-center gap-16 mb-20">
+                    <button class="btn-icon" id="prev-month" aria-label="上一月">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <span class="text-xl font-bold">2026年5月</span>
+                    <button class="btn-icon" id="next-month" aria-label="下一月">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-7 gap-4 mb-8">
+                    <div class="text-center text-sm text-muted font-medium">日</div>
+                    <div class="text-center text-sm text-muted font-medium">一</div>
+                    <div class="text-center text-sm text-muted font-medium">二</div>
+                    <div class="text-center text-sm text-muted font-medium">三</div>
+                    <div class="text-center text-sm text-muted font-medium">四</div>
+                    <div class="text-center text-sm text-muted font-medium">五</div>
+                    <div class="text-center text-sm text-muted font-medium">六</div>
+                </div>
+
+                <div class="calendar-grid">
+                    <div class="calendar-day other-month">27</div>
+                    <div class="calendar-day other-month">28</div>
+                    <div class="calendar-day other-month">29</div>
+                    <div class="calendar-day other-month">30</div>
+                    <div class="calendar-day has-tomatoes">1</div>
+                    <div class="calendar-day has-tomatoes">2</div>
+                    <div class="calendar-day has-tomatoes">3</div>
+                    <div class="calendar-day has-tomatoes">4</div>
+                    <div class="calendar-day has-tomatoes">5</div>
+                    <div class="calendar-day has-tomatoes">6</div>
+                    <div class="calendar-day has-tomatoes">7</div>
+                    <div class="calendar-day has-tomatoes">8</div>
+                    <div class="calendar-day has-tomatoes">9</div>
+                    <div class="calendar-day has-tomatoes">10</div>
+                    <div class="calendar-day has-tomatoes">11</div>
+                    <div class="calendar-day has-tomatoes">12</div>
+                    <div class="calendar-day has-tomatoes">13</div>
+                    <div class="calendar-day has-tomatoes">14</div>
+                    <div class="calendar-day has-tomatoes">15</div>
+                    <div class="calendar-day has-tomatoes">16</div>
+                    <div class="calendar-day has-tomatoes">17</div>
+                    <div class="calendar-day has-tomatoes">18</div>
+                    <div class="calendar-day has-tomatoes">19</div>
+                    <div class="calendar-day has-tomatoes">20</div>
+                    <div class="calendar-day has-tomatoes">21</div>
+                    <div class="calendar-day has-tomatoes">22</div>
+                    <div class="calendar-day has-tomatoes">23</div>
+                    <div class="calendar-day has-tomatoes">24</div>
+                    <div class="calendar-day today">25</div>
+                    <div class="calendar-day">26</div>
+                    <div class="calendar-day">27</div>
+                    <div class="calendar-day">28</div>
+                    <div class="calendar-day">29</div>
+                    <div class="calendar-day">30</div>
+                    <div class="calendar-day other-month">1</div>
+                    <div class="calendar-day other-month">2</div>
+                    <div class="calendar-day other-month">3</div>
+                    <div class="calendar-day other-month">4</div>
+                    <div class="calendar-day other-month">5</div>
+                    <div class="calendar-day other-month">6</div>
+                </div>
+
+                <div class="card mt-20" id="day-detail">
+                    <div class="flex-between mb-16">
+                        <div class="font-bold">5月25日 今日记录</div>
+                        <div class="tag tag-red">3 个番茄</div>
+                    </div>
+                    
+                    <div class="space-y-12">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold">完成项目报告</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 工作</div>
+                            </div>
+                            <div class="tag tag-red">工作</div>
+                        </div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold">学习新框架</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 学习</div>
+                            </div>
+                            <div class="tag tag-blue">学习</div>
+                        </div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-semibold">阅读技术文档</div>
+                                <div class="text-sm text-muted mt-2">25分钟 · 阅读</div>
+                            </div>
+                            <div class="tag tag-green">阅读</div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-primary w-full mt-24" id="generate-report">生成报告</button>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

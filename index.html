@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>番茄钟 - 高保真原型</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 48px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .header h1::before {
+            content: '🍅';
+            font-size: 32px;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.8;
+            font-weight: 400;
+        }
+
+        .pages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(393px, 1fr));
+            gap: 32px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page-title {
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            padding: 8px 16px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .phone-frame {
+            width: 393px;
+            height: 852px;
+            background: linear-gradient(180deg, #1c1c1c 0%, #0f0f0f 100%);
+            border-radius: 50px;
+            padding: 20px;
+            box-shadow: 
+                0 25px 60px -12px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(255, 255, 255, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .notch {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 190px;
+            height: 28px;
+            background: #0f0f0f;
+            border-radius: 0 0 20px 20px;
+            z-index: 10;
+        }
+
+        .status-bar {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            height: 44px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            z-index: 10;
+            padding-top: 4px;
+        }
+
+        .status-bar-left {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .status-bar-right {
+            display: flex;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 40px;
+            background: white;
+        }
+
+        @media (max-width: 800px) {
+            .pages-container {
+                grid-template-columns: 1fr;
+            }
+
+            .phone-frame {
+                width: 100%;
+                max-width: 393px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 12px;
+            margin-top: 48px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>番茄钟应用</h1>
+        <p>高保真原型展示 - 专注让生活更美好</p>
+    </div>
+
+    <div class="pages-container">
+        <div class="page-wrapper">
+            <div class="page-title">🍅 主控台</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="home.html" title="番茄钟主控台"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">📝 快速记录</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="quick-record.html" title="快速记录"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">📋 任务关联</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="task-associate.html" title="任务关联"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">⚠️ 打断处理</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="interruption.html" title="打断处理"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">📅 日历视图</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="calendar.html" title="日历视图"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">📊 统计分析</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="statistics.html" title="统计分析"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">🕐 时间线</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="timeline.html" title="时间线"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">📄 报告生成</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="report.html" title="报告生成"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">⚙️ 设置中心</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="settings.html" title="设置中心"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">🏷️ 标签管理</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="tag-management.html" title="标签管理"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">🎯 目标设置</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="goal-setting.html" title="目标设置"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">🎨 个性化</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="personalization.html" title="个性化设置"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">💾 数据管理</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="data-management.html" title="数据管理"></iframe>
+            </div>
+        </div>
+
+        <div class="page-wrapper">
+            <div class="page-title">👤 个人中心</div>
+            <div class="phone-frame">
+                <div class="notch"></div>
+                <div class="status-bar">
+                    <span class="status-bar-left">9:41</span>
+                    <div class="status-bar-right">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+                <iframe src="profile.html" title="个人中心"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>番茄钟 v2.0.1 · 专注让生活更美好</p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+</body>
+</html>

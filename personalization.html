@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个性化设置</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">个性化</h1>
+                    <div class="w-14"></div>
+                </div>
+
+                <div class="card mb-16">
+                    <div class="font-semibold mb-12">主题颜色</div>
+                    <div class="grid grid-cols-4 gap-10">
+                        <div class="theme-color active" style="background: linear-gradient(135deg, #ef4444, #dc2626);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #3b82f6, #2563eb);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #22c55e, #16a34a);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #f59e0b, #d97706);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #ec4899, #db2777);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #06b6d4, #0891b2);"></div>
+                        <div class="theme-color" style="background: linear-gradient(135deg, #6366f1, #4f46e5);"></div>
+                    </div>
+                </div>
+
+                <div class="card mb-16">
+                    <div class="font-semibold mb-12">界面样式</div>
+                    <div class="grid grid-cols-2 gap-10">
+                        <div class="style-card active">
+                            <div class="style-preview light"></div>
+                            <div class="text-center mt-6">
+                                <div class="font-medium">浅色模式</div>
+                                <div class="text-xs text-muted">明亮清爽</div>
+                            </div>
+                        </div>
+                        <div class="style-card">
+                            <div class="style-preview dark"></div>
+                            <div class="text-center mt-6">
+                                <div class="font-medium">深色模式</div>
+                                <div class="text-xs text-muted">护眼舒适</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="font-semibold mb-12">声音与震动</div>
+                    <div class="space-y-16">
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">专注结束提示音</div>
+                                <div class="text-sm text-muted mt-1">番茄完成时播放提示音</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">震动反馈</div>
+                                <div class="text-sm text-muted mt-1">完成番茄时震动提醒</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <div class="h-px bg-gray-100"></div>
+                        <div class="flex-between">
+                            <div>
+                                <div class="font-medium">背景音效</div>
+                                <div class="text-sm text-muted mt-1">专注期间播放白噪音</div>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

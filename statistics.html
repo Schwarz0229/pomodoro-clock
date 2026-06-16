@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>统计分析</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">统计分析</h1>
+                    <button class="btn-secondary" id="generate-report">生成报告</button>
+                </div>
+
+                <div class="tab-filter">
+                    <div class="tab-filter-item active">今日</div>
+                    <div class="tab-filter-item">本周</div>
+                    <div class="tab-filter-item">本月</div>
+                    <div class="tab-filter-item">自定义</div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-12 mt-20">
+                    <div class="stat-card">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-primary/10 flex-center mb-6">
+                            <i class="fa-solid fa-clock text-primary text-xl"></i>
+                        </div>
+                        <div class="stat-value">1h 45m</div>
+                        <div class="stat-label">专注时长</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-green-50 flex-center mb-6">
+                            <i class="fa-solid fa-tomato text-green-600 text-xl"></i>
+                        </div>
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">完成番茄</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-blue-50 flex-center mb-6">
+                            <i class="fa-solid fa-timer text-blue-600 text-xl"></i>
+                        </div>
+                        <div class="stat-value">25m</div>
+                        <div class="stat-label">平均专注</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-orange-50 flex-center mb-6">
+                            <i class="fa-solid fa-alert-circle text-orange-600 text-xl"></i>
+                        </div>
+                        <div class="stat-value">2</div>
+                        <div class="stat-label">打断次数</div>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <div class="flex-between mb-8">
+                        <div class="chart-title">每日专注时长</div>
+                        <span class="text-xs text-muted">近7天</span>
+                    </div>
+                    <div class="line-chart">
+                        <div class="line-bar" style="height: 40%;"></div>
+                        <div class="line-bar" style="height: 65%;"></div>
+                        <div class="line-bar" style="height: 30%;"></div>
+                        <div class="line-bar" style="height: 80%;"></div>
+                        <div class="line-bar" style="height: 55%;"></div>
+                        <div class="line-bar" style="height: 70%;"></div>
+                        <div class="line-bar" style="height: 100%;"></div>
+                    </div>
+                    <div class="flex justify-between mt-8 text-xs text-muted">
+                        <span>周一</span>
+                        <span>周二</span>
+                        <span>周三</span>
+                        <span>周四</span>
+                        <span>周五</span>
+                        <span>周六</span>
+                        <span>周日</span>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <div class="flex-between mb-8">
+                        <div class="chart-title">任务标签分布</div>
+                    </div>
+                    <div class="flex-center">
+                        <div class="pie-chart"></div>
+                    </div>
+                    <div class="pie-legend">
+                        <div class="pie-legend-item"><div class="pie-color" style="background: #ef4444;"></div><span>工作 34%</span></div>
+                        <div class="pie-legend-item"><div class="pie-color" style="background: #3b82f6;"></div><span>学习 25%</span></div>
+                        <div class="pie-legend-item"><div class="pie-color" style="background: #22c55e;"></div><span>阅读 20%</span></div>
+                        <div class="pie-legend-item"><div class="pie-color" style="background: #f59e0b;"></div><span>其他 21%</span></div>
+                    </div>
+                </div>
+
+                <div class="card mt-16">
+                    <div class="font-semibold mb-16">效率预估</div>
+                    <input type="text" placeholder="任务名称" class="mb-12" />
+                    <div class="flex-center gap-12 mb-16">
+                        <input type="number" placeholder="预估番茄数" style="flex: 1;" />
+                        <span class="text-muted">个番茄</span>
+                    </div>
+                    <button class="btn-primary w-full" id="calculate-btn">计算预估时长</button>
+                    <div class="text-center mt-12 p-8 bg-blue-50 rounded-xl">
+                        <div class="text-sm text-muted">预估完成时长</div>
+                        <div class="text-3xl font-bold text-primary mt-2">2小时5分钟</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

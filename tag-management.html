@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>标签管理</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">标签管理</h1>
+                    <button class="btn-primary" id="add-tag-btn">新建标签</button>
+                </div>
+
+                <div class="grid grid-cols-2 gap-10 mb-20">
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-red-100 flex-center mb-6">
+                            <i class="fa-solid fa-briefcase text-red-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">工作</div>
+                        <div class="text-sm text-muted mt-2">32 个番茄</div>
+                    </div>
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-blue-100 flex-center mb-6">
+                            <i class="fa-solid fa-book-open text-blue-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">学习</div>
+                        <div class="text-sm text-muted mt-2">24 个番茄</div>
+                    </div>
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-green-100 flex-center mb-6">
+                            <i class="fa-solid fa-file-text text-green-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">阅读</div>
+                        <div class="text-sm text-muted mt-2">18 个番茄</div>
+                    </div>
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-purple-100 flex-center mb-6">
+                            <i class="fa-solid fa-lightbulb text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">创意</div>
+                        <div class="text-sm text-muted mt-2">12 个番茄</div>
+                    </div>
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-orange-100 flex-center mb-6">
+                            <i class="fa-solid fa-code text-orange-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">编程</div>
+                        <div class="text-sm text-muted mt-2">28 个番茄</div>
+                    </div>
+                    <div class="card p-6">
+                        <div class="w-12 h-12 rounded-xl bg-pink-100 flex-center mb-6">
+                            <i class="fa-solid fa-music text-pink-600 text-xl"></i>
+                        </div>
+                        <div class="font-semibold">娱乐</div>
+                        <div class="text-sm text-muted mt-2">8 个番茄</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="font-semibold mb-12">快速添加标签</div>
+                    <div class="flex flex-wrap gap-6">
+                        <button class="tag tag-red">工作</button>
+                        <button class="tag tag-blue">学习</button>
+                        <button class="tag tag-green">阅读</button>
+                        <button class="tag tag-purple">创意</button>
+                        <button class="tag tag-orange">编程</button>
+                        <button class="tag tag-pink">娱乐</button>
+                        <button class="tag tag-gray">其他</button>
+                        <button class="tag tag-add">+ 添加</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item active">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

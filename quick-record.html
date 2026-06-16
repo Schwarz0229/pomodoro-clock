@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>快速记录</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="status-bar">
+            <div class="status-bar-left">9:41</div>
+            <div class="status-bar-right">
+                <i class="fa-solid fa-signal"></i>
+                <i class="fa-solid fa-wifi"></i>
+                <i class="fa-solid fa-battery-full"></i>
+            </div>
+        </div>
+        
+        <div class="app-content">
+            <div class="page">
+                <div class="flex-between mb-24">
+                    <button class="btn-icon" id="back-btn" aria-label="返回">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <h1 class="text-xl font-bold">快速记录</h1>
+                    <button class="btn-secondary" id="save-btn" aria-label="保存">保存</button>
+                </div>
+
+                <div class="card">
+                    <textarea id="content-input" placeholder="记录本次专注完成的内容...">完成项目报告初稿，整理了市场分析数据和竞品对比</textarea>
+                </div>
+
+                <div class="mt-20">
+                    <div class="flex-between mb-16">
+                        <span class="text-base font-semibold">标签</span>
+                        <button class="text-sm text-primary font-medium" id="add-tag-btn">+ 新增标签</button>
+                    </div>
+                    
+                    <div class="flex gap-10 flex-wrap">
+                        <div class="tag tag-red active">工作</div>
+                        <div class="tag tag-blue">学习</div>
+                        <div class="tag tag-green">阅读</div>
+                        <div class="tag tag-yellow">写作</div>
+                        <div class="tag tag-purple">思考</div>
+                        <div class="tag tag-pink">创意</div>
+                    </div>
+                </div>
+
+                <div class="card mt-20">
+                    <div class="flex-between">
+                        <div class="flex-center gap-12">
+                            <div class="w-10 h-10 rounded-xl bg-primary/10 flex-center">
+                                <i class="fa-solid fa-clock text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm text-muted">专注时长</div>
+                                <div class="text-lg font-semibold">25 分钟</div>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm text-muted">番茄数</div>
+                            <div class="text-lg font-semibold">1</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-16 mt-32">
+                    <button class="flex-1 btn-secondary" id="draft-btn">暂存</button>
+                    <button class="flex-1 btn-primary" id="submit-btn">提交</button>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>番茄钟</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-calendar"></i>
+                    <span>日历</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-bar-chart"></i>
+                    <span>统计</span>
+                </div>
+                <div class="tab-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>我的</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
